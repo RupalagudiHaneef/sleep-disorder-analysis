@@ -24,18 +24,14 @@ This project analyzes a real-world sleep health dataset to explore sleep pattern
 - Summary statistics and trend analysis
 
 ## How to Run the Project
+
+### Option 1: Run on Google Colab (Recommended)
+1. Open this notebook on Google Colab:  
+   [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/haneefrupalagudi/sleep-disorder-analysis/blob/main/notebooks/sleep_analysis.ipynb)
+2. Run the notebook directly in your browser without installing anything.
+
+### Option 2: Run Locally
 1. Install Python (version 3.x)
 2. Install required libraries:
-
-
-3. Open the Jupyter Notebook (`notebooks/sleep_analysis.ipynb`) or Python scripts in `scripts/`
-
-## Key Learnings
-- Practical experience with real-world datasets
-- Data cleaning and preprocessing
-- Exploratory data analysis (EDA)
-- Data visualization
-- Extracting actionable insights for healthcare
-
-## Contact
-For any questions or discussions, feel free to reach out via email: haneefrupalagudi@gmail.com
+   ```bash
+   pip install pandas matplotlib numpy
