@@ -1,37 +1,76 @@
-# Sleep Disorder Data Analysis
+# Sleep Disorder Analysis
 
-## Overview
-This project analyzes a real-world sleep health dataset to explore sleep patterns and identify factors related to sleep disorders. The goal is to demonstrate how data analysis using Python and SQL can generate meaningful insights in a healthcare context.
+A Python-based data analysis project exploring sleep patterns and factors associated with sleep disorders using a sleep-health dataset.
 
-## Technologies Used
-- Python
-- SQL
-- Pandas
-- Matplotlib
-- NumPy
+The project focuses on preparing the data, performing exploratory data analysis (EDA), and communicating patterns through visualizations.
 
-## How the Project Works
-1. Load the dataset using Python
-2. Clean and preprocess the data
-3. Perform exploratory data analysis (EDA)
-4. Analyze relationships between sleep duration and health factors
-5. Summarize findings using tables and visualizations
+## Project objectives
 
-## Key Analysis Performed
-- Distribution of sleep duration
-- Relationship between sleep duration and age
-- Identification of patterns linked to sleep disorders
-- Summary statistics and trend analysis
+- Understand the structure and quality of the dataset.
+- Explore sleep duration and related health and lifestyle attributes.
+- Examine relationships between sleep patterns, age, and other available variables.
+- Summarize observations using descriptive statistics and visualizations.
 
-## How to Run the Project
+## Tools and technologies
 
-### Option 1: Run on Google Colab (Recommended)
-1. Open this notebook on Google Colab:  
-   [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/haneefrupalagudi/sleep-disorder-analysis/blob/main/notebooks/sleep_analysis.ipynb)
-2. Run the notebook directly in your browser without installing anything.
+| Area | Tools |
+|---|---|
+| Programming | Python |
+| Data manipulation | Pandas, NumPy |
+| Visualization | Matplotlib |
+| Querying | SQL |
 
-### Option 2: Run Locally
-1. Install Python (version 3.x)
-2. Install required libraries:
+## Analysis workflow
+
+1. Load the dataset.
+2. Inspect columns, data types, and missing values.
+3. Clean and prepare the data for analysis.
+4. Perform exploratory analysis and calculate summary statistics.
+5. Visualize distributions and relationships.
+6. Summarize findings and limitations.
+
+## Run the notebook
+
+### Google Colab
+
+Open the notebook in Colab:
+
+[Open sleep analysis notebook](https://colab.research.google.com/github/RupalagudiHaneef/sleep-disorder-analysis/blob/main/notebooks/sleep_analysis.ipynb)
+
+### Run locally
+
+1. Clone the repository:
+
    ```bash
-   pip install pandas matplotlib numpy
+   git clone https://github.com/RupalagudiHaneef/sleep-disorder-analysis.git
+   cd sleep-disorder-analysis
+   ```
+
+2. Install the core Python libraries:
+
+   ```bash
+   pip install pandas numpy matplotlib
+   ```
+
+3. Open the notebook in Jupyter:
+
+   ```bash
+   jupyter notebook
+   ```
+
+   Then open the analysis notebook from the `notebooks` directory.
+
+## Notes
+
+This repository is an exploratory data analysis project. Relationships observed in the dataset should not be interpreted as proof of causation or as a medical diagnosis.
+
+## Author
+
+**Haneef Rupalagudi**
+
+- [GitHub](https://github.com/RupalagudiHaneef)
+- [LinkedIn](https://linkedin.com/in/haneef-rupalagudi-573b2b262)
+
+---
+
+Feedback and suggestions are welcome.
