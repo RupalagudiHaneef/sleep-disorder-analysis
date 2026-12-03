@@ -1,76 +1,36 @@
 # Sleep Disorder Analysis
 
-A Python-based data analysis project exploring sleep patterns and factors associated with sleep disorders using a sleep-health dataset.
+Documentation for exploratory analysis of sleep patterns and related lifestyle factors using Python.
 
-The project focuses on preparing the data, performing exploratory data analysis (EDA), and communicating patterns through visualizations.
+[Developer portfolio](https://rupalagudihaneef.github.io/haneefrupalagudi.github.io/) · [Related IEEE publication](https://ieeexplore.ieee.org/document/10864175)
 
-## Project objectives
+## Scope
 
-- Understand the structure and quality of the dataset.
-- Explore sleep duration and related health and lifestyle attributes.
-- Examine relationships between sleep patterns, age, and other available variables.
-- Summarize observations using descriptive statistics and visualizations.
+The documented workflow explores sleep duration, lifestyle attributes and relationships in sleep-health data using Pandas, NumPy, Matplotlib and SQL.
 
-## Tools and technologies
+## Planned analysis workflow
 
-| Area | Tools |
-|---|---|
-| Programming | Python |
-| Data manipulation | Pandas, NumPy |
-| Visualization | Matplotlib |
-| Querying | SQL |
+1. Obtain the original dataset from its documented source.
+2. Inspect data types, missing values and distributions.
+3. Clean and prepare the data.
+4. Explore relationships and summarize descriptive statistics.
+5. Visualize findings and document limitations.
 
-## Analysis workflow
+## Current repository status
 
-1. Load the dataset.
-2. Inspect columns, data types, and missing values.
-3. Clean and prepare the data for analysis.
-4. Perform exploratory analysis and calculate summary statistics.
-5. Visualize distributions and relationships.
-6. Summarize findings and limitations.
+This repository currently contains documentation, a license and a gitignore file. The original dataset, analysis notebooks and trained model artifacts are not included. There is no runnable Colab notebook at present. The previously documented notebook link has been removed until the original code is restored.
 
-## Run the notebook
+## Related research
 
-### Google Colab
+**Sleep Disorder Classification using Ensemble Machine Learning Models**  
+[IEEE Xplore](https://ieeexplore.ieee.org/document/10864175)
 
-Open the notebook in Colab:
+The portfolio reports 92% classification accuracy from ensemble research involving stacking and voting classifiers. The metric is a reported research result, not a result reproduced from this repository. The analysis and related research should not be treated as a medical diagnosis or clinical decision tool.
 
-[Open sleep analysis notebook](https://colab.research.google.com/github/RupalagudiHaneef/sleep-disorder-analysis/blob/main/notebooks/sleep_analysis.ipynb)
+## Next steps
 
-### Run locally
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/RupalagudiHaneef/sleep-disorder-analysis.git
-   cd sleep-disorder-analysis
-   ```
-
-2. Install the core Python libraries:
-
-   ```bash
-   pip install pandas numpy matplotlib
-   ```
-
-3. Open the notebook in Jupyter:
-
-   ```bash
-   jupyter notebook
-   ```
-
-   Then open the analysis notebook from the `notebooks` directory.
-
-## Notes
-
-This repository is an exploratory data analysis project. Relationships observed in the dataset should not be interpreted as proof of causation or as a medical diagnosis.
+Restore the original notebook and document dataset provenance, dependencies, methodology, evaluation splits and reproducible results. Do not upload personal health records or data that cannot be redistributed.
 
 ## Author
 
-**Haneef Rupalagudi**
-
-- [GitHub](https://github.com/RupalagudiHaneef)
-- [LinkedIn](https://linkedin.com/in/haneef-rupalagudi-573b2b262)
-
----
-
-Feedback and suggestions are welcome.
+Haneef Rupalagudi · [GitHub](https://github.com/RupalagudiHaneef) · [LinkedIn](https://www.linkedin.com/in/haneef-rupalagudi-573b2b262/)
